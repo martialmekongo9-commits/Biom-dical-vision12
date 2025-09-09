@@ -1,0 +1,333 @@
+/* 
+    Biomédicale Vision - Main Stylesheet
+    Colors: #1abc9c (green), #2c3e50 (dark blue), #fff (white)
+    Fonts: Montserrat/Roboto Slab (titles), Open Sans/Lato (text)
+    Responsive, clean, modern design
+*/
+
+/* Reset and base styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html {
+    scroll-behavior: smooth;
+}
+body {
+    font-family: 'Open Sans', 'Lato', Arial, sans-serif;
+    background: #fff;
+    color: #2c3e50;
+    line-height: 1.6;
+}
+
+/* Container */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1.2rem;
+}
+
+/* Event Announcement Bar */
+.event-bar {
+    background: #1abc9c;
+    color: #fff;
+    text-align: center;
+    padding: 0.55rem 0;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    font-size: 1rem;
+}
+
+/* Header and Navigation */
+header {
+    background: #2c3e50;
+    padding: 0.7rem 0;
+    box-shadow: 0 2px 8px rgba(44, 62, 80, 0.05);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+.nav-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.logo a {
+    font-family: 'Montserrat', 'Roboto Slab', serif;
+    font-size: 2rem;
+    text-decoration: none;
+    font-weight: 700;
+}
+.logo-green { color: #1abc9c; }
+.logo-blue { color: #2c3e50; }
+nav ul {
+    display: flex;
+    gap: 1.2rem;
+}
+nav ul li {
+    list-style: none;
+}
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 1.05rem;
+    font-weight: 600;
+    font-family: 'Open Sans', 'Lato', Arial, sans-serif;
+    transition: color 0.2s;
+}
+nav ul li a:hover {
+    color: #1abc9c;
+}
+
+/* Hero Section */
+.hero {
+    background: linear-gradient(90deg, #1abc9c 0%, #2c3e50 100%);
+    color: #fff;
+    padding: 3rem 0 2rem 0;
+}
+.hero-content {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+}
+.hero-text {
+    flex: 1 1 350px;
+    margin-right: 2rem;
+}
+.hero-text h1 {
+    font-family: 'Montserrat', 'Roboto Slab', serif;
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+.hero-text p {
+    font-size: 1.2rem;
+    margin-bottom: 1.5rem;
+    max-width: 520px;
+}
+.btn-primary {
+    background: #fff;
+    color: #1abc9c;
+    padding: 0.65rem 1.5rem;
+    border: none;
+    border-radius: 24px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    text-decoration: none;
+    box-shadow: 0 2px 6px rgba(44, 62, 80, 0.06);
+    transition: background 0.2s, color 0.2s;
+    cursor: pointer;
+    font-family: 'Montserrat', 'Roboto Slab', serif;
+}
+.btn-primary:hover {
+    background: #1abc9c;
+    color: #fff;
+}
+.hero-image {
+    flex: 1 1 300px;
+    text-align: right;
+}
+.hero-image img {
+    max-width: 100%;
+    border-radius: 12px;
+    box-shadow: 0 4px 24px rgba(44, 62, 80, 0.09);
+}
+
+/* Section Title */
+.section-title {
+    font-family: 'Montserrat', 'Roboto Slab', serif;
+    color: #1abc9c;
+    font-size: 2rem;
+    margin-bottom: 1.2rem;
+    font-weight: 700;
+    text-align: left;
+}
+
+/* Section */
+.section {
+    padding: 2.8rem 0 2rem 0;
+}
+
+/* Card Grid */
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+    gap: 2rem;
+}
+
+/* Article Cards */
+.article-card {
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 2px 12px rgba(44, 62, 80, 0.07);
+    overflow: hidden;
+    transition: transform 0.15s, box-shadow 0.15s;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    min-width: 0;
+}
+.article-card:hover {
+    transform: translateY(-6px) scale(1.02);
+    box-shadow: 0 5px 24px rgba(44, 62, 80, 0.15);
+}
+.article-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    background: #eee;
+    display: block;
+}
+.card-content {
+    padding: 1rem 1rem 1.2rem 1rem;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+.card-content h3 {
+    font-family: 'Montserrat', 'Roboto Slab', serif;
+    color: #2c3e50;
+    font-size: 1.1rem;
+    font-weight: bold;
+    margin-bottom: 0.6rem;
+}
+.card-content p {
+    font-size: 1rem;
+    color: #444;
+    flex: 1;
+}
+
+/* Newsletter Section */
+.newsletter-section {
+    background: #f8f8f8;
+    border-top: 1px solid #e0e0e0;
+    border-bottom: 1px solid #e0e0e0;
+    text-align: center;
+}
+.newsletter-form {
+    margin-top: 1.5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.7rem;
+    flex-wrap: wrap;
+}
+.newsletter-form input[type="email"] {
+    padding: 0.7rem 1rem;
+    border: 1px solid #ccc;
+    border-radius: 24px;
+    font-size: 1rem;
+    font-family: 'Open Sans', 'Lato', Arial, sans-serif;
+    width: 260px;
+    transition: border 0.2s;
+}
+.newsletter-form input[type="email"]:focus {
+    outline: none;
+    border: 1.5px solid #1abc9c;
+}
+
+/* Footer */
+footer {
+    background: #2c3e50;
+    color: #fff;
+    padding: 1.5rem 0 0.7rem 0;
+    margin-top: 2rem;
+}
+.footer-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.1rem;
+}
+.footer-links {
+    display: flex;
+    gap: 1.5rem;
+    margin-bottom: 0.3rem;
+}
+.footer-links a {
+    color: #1abc9c;
+    text-decoration: none;
+    font-size: 1.05rem;
+    transition: color 0.2s;
+}
+.footer-links a:hover {
+    color: #fff;
+}
+.footer-social {
+    display: flex;
+    gap: 1rem;
+}
+.footer-social a img {
+    width: 26px;
+    height: 26px;
+    filter: grayscale(0.5) brightness(2);
+    transition: filter 0.2s;
+}
+.footer-social a:hover img {
+    filter: grayscale(0) brightness(1.2);
+}
+.footer-note {
+    font-size: 0.98rem;
+    color: #cccccc;
+    margin-top: 0.6rem;
+    text-align: center;
+}
+
+/* Responsive Styles */
+@media (max-width: 900px) {
+    .hero-content {
+        flex-direction: column;
+        align-items: flex-start;
+        text-align: left;
+    }
+    .hero-image {
+        text-align: left;
+        margin-top: 1.5rem;
+        width: 100%;
+    }
+    .nav-content {
+        flex-direction: column;
+        gap: 0.7rem;
+        align-items: flex-start;
+    }
+}
+
+@media (max-width: 700px) {
+    .card-grid {
+        grid-template-columns: 1fr;
+        gap: 1.3rem;
+    }
+    .section-title {
+        font-size: 1.5rem;
+    }
+    .hero-text h1 {
+        font-size: 2rem;
+    }
+    header, .event-bar {
+        font-size: 0.98rem;
+    }
+    .newsletter-form {
+        flex-direction: column;
+        gap: 0.7rem;
+    }
+    .footer-content {
+        gap: 0.7rem;
+    }
+}
+
+/* Small devices */
+@media (max-width: 500px) {
+    .container {
+        padding: 0 0.4rem;
+    }
+    .hero-text h1 {
+        font-size: 1.3rem;
+    }
+    .section-title {
+        font-size: 1.15rem;
+    }
+    .footer-links, .footer-social {
+        gap: 0.8rem;
+    }
+}
